@@ -2,6 +2,8 @@
 
 **An intelligent digital twin platform for 3D infrastructure visualization, remote facility monitoring, predictive insights, and resource management.**
 
+DEMO VIDEO YOUTUBE LINK-https://youtu.be/bbslmZ9EN3c
+
 ---
 
 ## Overview
